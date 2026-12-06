@@ -1,0 +1,15 @@
+Date,Order ID,Order Type,Status,Payment Type,Scout Name,Amount,Scout Allocated Amount,Split Method,Storefront Name,Storefront Reservation,Shift
+2025-09-13,EXAMPLE-001,Storefront,Complete,CREDIT,Scout A,40.00,20.00,Shift,Example Store A,2025-09-13 10:00-12:00,10:00-11:00
+2025-09-13,EXAMPLE-001,Storefront,Complete,CREDIT,Scout B,40.00,20.00,Shift,Example Store A,2025-09-13 10:00-12:00,10:00-11:00
+2025-09-13,EXAMPLE-002,Storefront,Complete,CREDIT,Scout A,20.00,10.00,Shift,Example Store A,2025-09-13 10:00-12:00,10:00-11:00
+2025-09-13,EXAMPLE-002,Storefront,Complete,CREDIT,Scout B,20.00,10.00,Shift,Example Store A,2025-09-13 10:00-12:00,10:00-11:00
+2025-09-13,EXAMPLE-003,Storefront,Complete,CREDIT,Scout A,50.00,25.00,Shift,Example Store A,2025-09-13 10:00-12:00,10:00-11:00
+2025-09-13,EXAMPLE-003,Storefront,Complete,CREDIT,Scout B,50.00,25.00,Shift,Example Store A,2025-09-13 10:00-12:00,10:00-11:00
+2025-09-13,EXAMPLE-004,Storefront,Complete,CREDIT,Scout A,30.00,15.00,Shift,Example Store A,2025-09-13 10:00-12:00,11:00-12:00
+2025-09-13,EXAMPLE-004,Storefront,Complete,CREDIT,Scout C,30.00,15.00,Shift,Example Store A,2025-09-13 10:00-12:00,11:00-12:00
+2025-09-13,EXAMPLE-005,Storefront,Complete,CREDIT,Scout A,25.00,12.50,Shift,Example Store A,2025-09-13 10:00-12:00,11:00-12:00
+2025-09-13,EXAMPLE-005,Storefront,Complete,CREDIT,Scout C,25.00,12.50,Shift,Example Store A,2025-09-13 10:00-12:00,11:00-12:00
+2025-09-13,EXAMPLE-006,Storefront,Complete,CREDIT,Scout B,45.00,45.00,Shift,Example Store B,2025-09-13 14:00-15:00,14:00-15:00
+2025-09-13,EXAMPLE-007,Wagon,Complete,CASH,Scout B,20.00,20.00,Individual,,,
+2025-09-13,EXAMPLE-008,Individual,Complete,CREDIT,Scout A,20.00,20.00,Individual,,,
+2025-09-13,EXAMPLE-009,Online,Complete,CREDIT,Scout C,100.00,100.00,Individual,,,
