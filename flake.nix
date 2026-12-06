@@ -16,9 +16,9 @@
         with pythonPackages; [
           ipykernel
           jupyter
-          nbconvert
           notebook
           pandas
+          papermill
         ]);
     in
     {
@@ -29,16 +29,16 @@
         {
           default = pkgs.writeShellApplication {
             name = "popcorn-sales-report";
-            runtimeInputs = [ (pythonEnv pkgs) ];
+            runtimeInputs = [ pkgs.coreutils (pythonEnv pkgs) ];
             text = ''
               notebook="''${1:-popcorn_sales_allocation.ipynb}"
-              output="''${2:-popcorn_sales_allocation.executed.ipynb}"
+              output="''${2:-output/popcorn_sales_allocation.ipynb}"
+              allocation="''${3:-data-example/sales_allocation.csv}"
 
-              jupyter nbconvert \
-                --to notebook \
-                --execute \
-                --output "$output" \
-                "$notebook"
+              mkdir -p "$(dirname "$output")"
+
+              papermill "$notebook" "$output" \
+                -p allocation_file "$allocation"
             '';
           };
         });

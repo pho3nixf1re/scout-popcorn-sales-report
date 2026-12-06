@@ -1,5 +1,5 @@
 # Data files
-data/
+data
 !data/.gitkeep
 
 # Python
@@ -17,6 +17,7 @@ venv/
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 *.executed.ipynb
+output/
 
 # IDE
 .vscode/
