@@ -99,10 +99,9 @@ For a portable containerized environment:
 ## Usage
 
 1. Open the notebook in Jupyter
-2. Run the **Configuration cell** (cell 2) which displays interactive text input widgets:
-   - **Shifts file**: Path or URL to shifts.csv (default: `data-example/shifts.csv`)
-   - **Sales file**: Path or URL to sales.csv (default: `data-example/sales.csv`)
-   - Edit these values directly in the text boxes before continuing
+2. Edit the file path variables in the **Configuration cell** (cell 2), then run it:
+   - `shifts_file`: Path or URL to shifts.csv (default: `data-example/shifts.csv`)
+   - `sales_file`: Path or URL to sales.csv (default: `data-example/sales.csv`)
 3. Run remaining cells sequentially to:
    - Load and clean shift data
    - Load and clean sales data
@@ -113,7 +112,7 @@ For a portable containerized environment:
 
 ### Acceptable Input Values
 
-The configuration widgets accept:
+The `shifts_file` and `sales_file` variables accept:
 - **Local paths**: `data/shifts.csv`, `data-example/shifts.csv`, or absolute paths like `C:/path/to/shifts.csv` (Windows) or `/home/user/path/to/shifts.csv` (Linux/Mac).
 - **URLs**: `https://example.com/popcorn/shifts.csv` (any HTTP/HTTPS URL).
 - Mixed sources are supported (e.g., local shifts file with remote sales file).
