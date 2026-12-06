@@ -16,11 +16,12 @@ based on:
 
 ## Inputs
 
-The following CSV files are required in the `data/` directory. The files
-are derived from the Trail's End sales and shift reports. The raw files are in
-xlsx format and must be exported to CSV. Delete any extraneous header rows
-such as the report title and spacing rows. Only include the headers as the first
-row.
+The following CSV files are required in the `data/` directory. They are derived
+from the **Master Shift** and **Sales Transaction Reports** available on the
+[Trail's End Leader Reports page](https://admin.trails-end.com/leader/reports).
+The reports are originally downloaded in XLSX format. Delete the first few rows
+containing the report title and any spacing rows, then convert each sheet to CSV
+so that only the column headers are in the first row.
 
 ### shifts.csv
 Contains scout shift assignments at various sites.
@@ -96,6 +97,25 @@ For a portable containerized environment:
    - Configure Jupyter port forwarding (port 8888)
    - Install Python and Jupyter VS Code extensions
 
+### Nix / Command Line
+
+With Nix flakes enabled, execute the notebook without starting the Jupyter web
+interface:
+
+```bash
+nix run
+```
+
+The runner uses the input paths from the notebook's configuration cell and
+writes the results to `popcorn_sales_allocation.executed.ipynb`. To use a
+different notebook or output path:
+
+```bash
+nix run -- path/to/notebook.ipynb path/to/output.ipynb
+```
+
+Run `nix develop` to enter a shell with Python, pandas, and Jupyter available.
+
 ## Usage
 
 1. Open the notebook in Jupyter
@@ -139,6 +159,8 @@ The final output is displayed in CSV format for easy copying and exporting.
 │   ├── sales.csv                   # Sample sales data
 │   └── README.md                   # Example data documentation
 ├── requirements.txt                # Python dependencies
+├── flake.nix                       # Nix CLI runner and development shell
+├── flake.lock                      # Pinned Nix dependencies
 ├── README.md                       # This file
 ├── .gitignore                      # Files excluded from git
 └── .devcontainer/                  # Dev container configuration
